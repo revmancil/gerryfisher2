@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gerry Fisher Auditing - Independent auditing and assurance services with 20+ years of expertise. Financial statement audits, compliance reviews, and forensic investigations.">
+    <title>Gerry Fisher Auditing | Independent Auditing & Assurance Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a1a1a;
+            --primary-dark: #0d0d0d;
+            --accent: #d4af37;
+            --silver: #c0c0c0;
+            --light-silver: #e8e8e8;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-900: #111827;
+            --white: #ffffff;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            color: var(--gray-700);
+            line-height: 1.6;
+            background: var(--white);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--primary);
+            border-bottom: 2px solid var(--accent);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-md);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--silver);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .cta-button {
+            background: var(--accent);
+            color: var(--primary);
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid var(--accent);
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 4rem 0;
+            margin-top: 0;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            color: var(--light-silver);
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .stat {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            border: 1px solid var(--accent);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            color: var(--silver);
+        }
+
+        .hero-image {
+            background: rgba(192, 192, 192, 0.05);
+            border-radius: 0.75rem;
+            padding: 2rem;
+            text-align: center;
+            color: rgba(192, 192, 192, 0.5);
+            border: 2px solid var(--accent);
+        }
+
+        /* Core Principles Section */
+        .principles {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #f5f5f5 0%, #eeeeee 100%);
+            border-top: 2px solid var(--accent);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .principle-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-md);
+            border-left: 4px solid var(--accent);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .principle-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .principle-card h3 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .principle-card p {
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 4rem 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            background: var(--light-silver);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            border: 2px solid #d0d0d0;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--accent);
+            background: var(--white);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card p {
+            color: var(--gray-600);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Industries Section */
+        .industries {
+            background: var(--primary);
+            padding: 4rem 0;
+            border-top: 2px solid var(--accent);
+            border-bottom: 2px solid var(--accent);
+        }
+
+        .industries .section-title {
+            color: var(--accent);
+        }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .industry-card {
+            background: rgba(212, 175, 55, 0.05);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s;
+            border: 1px solid var(--accent);
+        }
+
+        .industry-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        .industry-card h3 {
+            color: var(--accent);
+            margin-top: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .industry-card p {
+            color: var(--silver);
+            font-size: 0.95rem;
+        }
+
+        /* Process Section */
+        .process {
+            padding: 4rem 0;
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .timeline-item {
+            padding: 2rem;
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            color: var(--white);
+            border-radius: 0.75rem;
+            text-align: center;
+            position: relative;
+            border-top: 3px solid var(--accent);
+        }
+
+        .timeline-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .timeline-item h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            color: var(--accent);
+        }
+
+        .timeline-item p {
+            opacity: 0.95;
+            font-size: 0.95rem;
+            color: var(--light-silver);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background: linear-gradient(135deg, #f5f5f5 0%, #eeeeee 100%);
+            padding: 4rem 0;
+            border-top: 2px solid var(--accent);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-md);
+            border-top: 4px solid var(--accent);
+        }
+
+        .stars {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-text {
+            color: var(--gray-600);
+            margin-bottom: 1rem;
+            font-style: italic;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .testimonial-role {
+            color: var(--gray-600);
+            font-size: 0.9rem;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 4rem 0;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .pricing-card {
+            border: 2px solid var(--silver);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            text-align: center;
+            transition: all 0.3s;
+            background: var(--white);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--accent);
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(192, 192, 192, 0.05) 100%);
+            transform: scale(1.05);
+        }
+
+        .pricing-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin: 1rem 0;
+        }
+
+        .price-note {
+            color: var(--gray-600);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .features {
+            text-align: left;
+            margin: 1.5rem 0;
+        }
+
+        .features li {
+            padding: 0.5rem 0;
+            color: var(--gray-600);
+            list-style: none;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 4rem 0;
+            text-align: center;
+            margin: 3rem 0;
+            border-top: 2px solid var(--accent);
+            border-bottom: 2px solid var(--accent);
+        }
+
+        .cta-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            color: var(--light-silver);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #f5f5f5 0%, #eeeeee 100%);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            padding: 1.5rem;
+            background: var(--white);
+            border-radius: 0.5rem;
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--accent);
+        }
+
+        .contact-item h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-item p {
+            color: var(--gray-600);
+        }
+
+        .contact-item a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-md);
+            border: 2px solid var(--accent);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--silver);
+            border-radius: 0.375rem;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 0.75rem;
+            background: var(--accent);
+            color: var(--primary);
+            border: 2px solid var(--accent);
+            border-radius: 0.375rem;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+            border-top: 2px solid var(--accent);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .footer-section p {
+            color: var(--silver);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section ul li a {
+            color: var(--silver);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section ul li a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            padding-top: 1rem;
+            text-align: center;
+            color: var(--silver);
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .timeline-item {
+                min-height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">GF AUDITING</a>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#industries">Industries</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="cta-button" onclick="document.getElementById('contact-form').scrollIntoView()">Schedule Consultation</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div>
+                    <h1>Financial Integrity You Can Count On</h1>
+                    <p>Delivering accurate, transparent, and insightful financial evaluations for businesses, nonprofits, and government entities with over 20 years of expertise.</p>
+                    <button class="cta-button" style="padding: 0.875rem 2rem; font-size: 1rem;" onclick="document.getElementById('contact-form').scrollIntoView()">Get Your Free Consultation</button>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Audits Completed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">99%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <svg width="100%" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="80" width="200" height="140" stroke="rgba(212,175,55,0.3)" stroke-width="2" fill="none" rx="8"/>
+                        <line x1="70" y1="110" x2="230" y2="110" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+                        <line x1="70" y1="130" x2="230" y2="130" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+                        <line x1="70" y1="150" x2="230" y2="150" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+                        <line x1="70" y1="170" x2="230" y2="170" stroke="rgba(212,175,55,0.3)" stroke-width="1"/>
+                        <circle cx="150" cy="40" r="15" stroke="rgba(212,175,55,0.3)" stroke-width="2" fill="none"/>
+                        <text x="150" y="250" text-anchor="middle" fill="rgba(212,175,55,0.3)" font-size="14">Audit & Financial Analysis</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Principles -->
+    <section class="principles">
+        <div class="container">
+            <h2 class="section-title">Built on Three Unbreakable Principles</h2>
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <h3>🛡️ Trust</h3>
+                    <p>Every engagement is built on transparency and accountability. Your stakeholders can act on our findings with complete confidence in their accuracy and independence.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>🎯 Precision</h3>
+                    <p>We don't miss details. Our rigorous, methodical approach ensures every figure, every risk, and every discrepancy is identified and documented with meticulous care.</p>
+                </div>
+                <div class="principle-card">
+                    <h3>✓ Verification</h3>
+                    <p>We go beyond the surface with independent, objective verification. Your stakeholders gain the assurance they need to make informed decisions with confidence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Comprehensive Audit & Assurance Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Financial Statement Audits</h3>
+                    <p>Independent examination of financial records to provide stakeholders with confidence in accuracy and GAAP compliance. Perfect for public reporting requirements.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Internal Audits & Risk Assessment</h3>
+                    <p>Systematic evaluation of internal controls, governance, and risk management to strengthen operational resilience and identify improvement opportunities.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✅</div>
+                    <h3>Compliance & Regulatory Audits</h3>
+                    <p>Ensuring adherence to applicable laws, regulations, and industry standards. Includes SOX compliance reviews and sector-specific audit requirements.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔎</div>
+                    <h3>Forensic Auditing & Fraud Detection</h3>
+                    <p>Investigative auditing to uncover financial irregularities, misappropriation of assets, and fraudulent activity with detailed reporting.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💡</div>
+                    <h3>Advisory & Process Improvement</h3>
+                    <p>Strategic recommendations to enhance efficiency, reduce risk exposure, and build stronger financial operations tailored to your organization.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤝</div>
+                    <h3>Specialized Industry Services</h3>
+                    <p>Tailored audit solutions for nonprofits, startups, healthcare, education, and financial institutions with sector-specific expertise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries" id="industries">
+        <div class="container">
+            <h2 class="section-title">Trusted Across Industries</h2>
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <div style="font-size: 3rem;">🏢</div>
+                    <h3>Small & Mid-Sized Businesses</h3>
+                    <p>Audit and advisory services scaled to your size and budget, with enterprise-level rigor and attention to detail.</p>
+                </div>
+                <div class="industry-card">
+                    <div style="font-size: 3rem;">🚀</div>
+                    <h3>Startups & Growth Companies</h3>
+                    <p>Investor-ready financial statements and internal controls to fuel your next stage of growth and secure funding.</p>
+                </div>
+                <div class="industry-card">
+                    <div style="font-size: 3rem;">🤝</div>
+                    <h3>Nonprofit Organizations</h3>
+                    <p>Specialized audit services that satisfy board requirements, grant obligations, and maintain donor confidence.</p>
+                </div>
+                <div class="industry-card">
+                    <div style="font-size: 3rem;">🏛️</div>
+                    <h3>Corporations & Enterprises</h3>
+                    <p>Independent audit engagements that satisfy regulatory requirements and protect stakeholder interests at scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <h2 class="section-title">Our Audit Process</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">1</div>
+                    <h3>Discovery & Planning</h3>
+                    <p>We assess your needs and develop a customized audit approach tailored to your organization's unique circumstances and risk profile.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">2</div>
+                    <h3>Fieldwork & Testing</h3>
+                    <p>Our team conducts thorough testing of financial records, internal controls, and supporting documentation with detailed analysis.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">3</div>
+                    <h3>Analysis & Review</h3>
+                    <p>We evaluate findings, assess risks, and identify discrepancies with comprehensive documentation and evidence gathering.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">4</div>
+                    <h3>Reporting & Insights</h3>
+                    <p>You receive a comprehensive audit report with clear findings, recommendations, and actionable insights for improvement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Gerry's team provided exceptional clarity into our financial operations. Their attention to detail and professional approach gave us complete confidence in our audit findings. Highly recommended."</p>
+                    <div class="testimonial-author">Sarah Mitchell</div>
+                    <div class="testimonial-role">CFO, TechStart Innovations</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"As a nonprofit, having an experienced auditor who understands our sector was invaluable. Their recommendations helped us streamline processes and strengthen our internal controls significantly."</p>
+                    <div class="testimonial-author">Michael Chen</div>
+                    <div class="testimonial-role">Executive Director, Community Foundation</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The forensic audit uncovered critical issues we weren't aware of. The professionalism and objectivity throughout the process was exactly what we needed to restore stakeholder trust."</p>
+                    <div class="testimonial-author">Jennifer Rodriguez</div>
+                    <div class="testimonial-role">Audit Committee Chair, Metropolitan Corp</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Transparent, Scalable Pricing</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Startup Audit</h3>
+                    <p>Perfect for early-stage companies</p>
+                    <div class="price">$2,500</div>
+                    <div class="price-note">Starting price</div>
+                    <ul class="features">
+                        <li>Financial statement review</li>
+                        <li>Limited scope testing</li>
+                        <li>Investor-ready report</li>
+                        <li>1 follow-up consultation</li>
+                    </ul>
+                    <button class="cta-button" style="width: 100%;">Learn More</button>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Business Audit</h3>
+                    <p>Most popular choice</p>
+                    <div class="price">$5,000</div>
+                    <div class="price-note">Starting price</div>
+                    <ul class="features">
+                        <li>Full financial audit</li>
+                        <li>Risk assessment</li>
+                        <li>Control recommendations</li>
+                        <li>Quarterly check-ins</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <button class="cta-button" style="width: 100%;">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise Audit</h3>
+                    <p>For larger organizations</p>
+                    <div class="price">Custom</div>
+                    <div class="price-note">Based on scope</div>
+                    <ul class="features">
+                        <li>Comprehensive audit</li>
+                        <li>Forensic investigation</li>
+                        <li>Multi-location audits</li>
+                        <li>Executive briefings</li>
+                        <li>Ongoing advisory</li>
+                    </ul>
+                    <button class="cta-button" style="width: 100%;">Request Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Strengthen Your Financial Integrity?</h2>
+            <p>Get a free consultation and discover how we can help your organization achieve clarity and confidence.</p>
+            <button class="cta-button" style="padding: 0.875rem 2rem; font-size: 1rem;" onclick="document.getElementById('contact-form').scrollIntoView()">Schedule Your Free Consultation</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📍 Office Location</h3>
+                        <p>123 Financial Plaza<br>Suite 500<br>New York, NY 10001</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Phone</h3>
+                        <p><a href="tel:+12125551234">(212) 555-1234</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p><a href="mailto:contact@gerryfisherauditing.com">contact@gerryfisherauditing.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕐 Office Hours</h3>
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 2:00 PM<br>Sunday: Closed</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name *</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service of Interest *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service...</option>
+                            <option value="financial-audit">Financial Statement Audit</option>
+                            <option value="internal-audit">Internal Audit & Risk Assessment</option>
+                            <option value="compliance">Compliance & Regulatory Audit</option>
+                            <option value="forensic">Forensic Auditing & Fraud Detection</option>
+                            <option value="advisory">Advisory & Process Improvement</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Schedule Free Consultation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Gerry Fisher Auditing</h4>
+                    <p>With over 20 years of experience, we deliver independent auditing and assurance services that strengthen financial integrity across multiple sectors.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Financial Statement Audits</a></li>
+                        <li><a href="#services">Internal Audits</a></li>
+                        <li><a href="#services">Compliance Audits</a></li>
+                        <li><a href="#services">Forensic Auditing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="#industries">Startups</a></li>
+                        <li><a href="#industries">Small Business</a></li>
+                        <li><a href="#industries">Nonprofits</a></li>
+                        <li><a href="#industries">Enterprises</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+12125551234">(212) 555-1234</a></li>
+                        <li><a href="mailto:contact@gerryfisherauditing.com">contact@gerryfisherauditing.com</a></li>
+                        <li><a href="#contact">Get in Touch</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gerry Fisher Auditing. All rights reserved. | <a href="#" style="color: inherit;">Privacy Policy</a> | <a href="#" style="color: inherit;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const company = document.getElementById('company').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+
+            // Simple validation
+            if (name && email && company && service && message) {
+                // Create mailto link
+                const mailtoLink = `mailto:contact@gerryfisherauditing.com?subject=Free%20Consultation%20Request%20from%20${encodeURIComponent(company)}&body=Name:%20${encodeURIComponent(name)}%0AEmail:%20${encodeURIComponent(email)}%0ACompany:%20${encodeURIComponent(company)}%0AService%20Interest:%20${encodeURIComponent(service)}%0AMessage:%20${encodeURIComponent(message)}`;
+                
+                // Open email client
+                window.location.href = mailtoLink;
+
+                // Show success message
+                alert('Thank you! Our team will contact you within 24 hours to schedule your free consultation.');
+                
+                // Reset form
+                event.target.reset();
+            }
+        }
+
+        // Smooth scroll enhancement
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const element = document.querySelector(href);
+                    if (element) {
+                        element.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
